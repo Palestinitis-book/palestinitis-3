@@ -97,6 +97,8 @@ blockquote{margin:28px 0;padding:4px 0 4px 22px;border-left:3px solid var(--red)
 .ev .mt a{color:var(--muted)}
 .tag{border:1px solid var(--rule);border-radius:999px;padding:0 8px}
 .tag.u{border-color:var(--red);color:var(--red)}
+.arc.eight{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:8px}
+.arc.eight a:nth-child(4n){border-right:0;margin-right:0}
 @media(max-width:600px){.ev{grid-template-columns:minmax(0,1fr)}.ev .mt{grid-column:1}}
 .next{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);font:500 15px Inter,system-ui,sans-serif}
 footer{grid-column:1/-1;border-top:1px solid var(--rule);padding-block:22px 34px;font:400 14px Inter,system-ui,sans-serif;color:var(--muted)}
@@ -114,6 +116,7 @@ main{padding-block:30px 60px}
 body{font-size:16.5px}
 .arc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:8px}
 .arc a:nth-child(2n){border-right:0;margin-right:0}
+.arc.eight{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .ch{grid-template-columns:32px minmax(0,1fr)}
 .ch .num{font-size:18px}
 }
@@ -165,16 +168,21 @@ sup.ref a:hover{text-decoration:underline}
       <p class="sub">Live with it or leave without it.</p>
       <p class="by">Herbert Paganini</p>
 
-      <div class="arc" aria-label="The four parts">
-        <a href="#contents" data-part="p1"><span class="n">Part I</span><span class="nm">Chronic</span><span class="d">The new normal</span></a>
-        <a href="#contents" data-part="p2"><span class="n">Part II</span><span class="nm">Weighing it up</span><span class="d">Reasons to stay, reasons to go</span></a>
-        <a href="#contents" data-part="p3"><span class="n">Part III</span><span class="nm">The decision</span><span class="d">The family decides</span></a>
-        <a href="#contents" data-part="p4"><span class="n">Part IV</span><span class="nm">Either / or</span><span class="d">Living with it, or leaving</span></a>
+      <div class="arc eight" aria-label="The eight parts">
+        <a href="#contents" data-part="p1"><span class="n">Part I</span><span class="nm">The claim</span><span class="d">No longer safe</span></a>
+        <a href="#contents" data-part="p2"><span class="n">Part II</span><span class="nm">We used to be safe</span><span class="d">Safe enough to feel British</span></a>
+        <a href="#contents" data-part="p3"><span class="n">Part III</span><span class="nm">The threat</span><span class="d">Who wants to hurt us</span></a>
+        <a href="#contents" data-part="p4"><span class="n">Part IV</span><span class="nm">Protections failed</span><span class="d">Law, police, courts</span></a>
+        <a href="#contents" data-part="p5"><span class="n">Part V</span><span class="nm">Politics</span><span class="d">Failing us</span></a>
+        <a href="#contents" data-part="p6"><span class="n">Part VI</span><span class="nm">The public</span><span class="d">Poisoned against us</span></a>
+        <a href="#contents" data-part="p7"><span class="n">Part VII</span><span class="nm">The defence</span><span class="d">Reasons to stay</span></a>
+        <a href="#contents" data-part="p8"><span class="n">Part VIII</span><span class="nm">The verdict</span><span class="d">Live with it, or leave</span></a>
       </div>
 
       <h3>What this book is</h3>
       <p>The first book, <a href="https://palestinitis-book.github.io/palestinitis/"><i>Palestinitis</i></a>, asked what happened. The second asked why it hasn't stopped. This one asks what now, for us.</p>
-      <p>Once hatred of Jews is a permanent feature of British life, a Jewish family has two choices. It can learn to live with it, the way you learn to live with a chronic illness. Or it can leave, and give up a country it loves. This book is about that decision.</p>
+      <p>It makes a case, at the kitchen table: <b>Jews are no longer safe in the UK.</b> We used to be safe, or safe enough. There is now a real threat. The protections have failed: the law, the police, the courts. Politics is failing us. And the public have been poisoned against us.</p>
+      <p>Running through the argument is a family conversation, recorded as it happens over the coming years: where the case is put, argued back against, and finally decided. Stay in Britain and learn to live with it, or leave.</p>
       <h3>Why the title</h3>
       <p>&ldquo;Live with it&rdquo; is what doctors say about a condition that won't go away, and what Jews in Britain keep being told. In &ldquo;leave without it&rdquo;, the &ldquo;it&rdquo; could be the disease, which you'd only escape by going, or Britain itself, the home you would lose. That double meaning is the book.</p>
 
@@ -187,7 +195,7 @@ sup.ref a:hover{text-decoration:underline}
     <section class="view" id="v-contents" hidden>
       <p class="wip"><b>Proposed outline.</b> A first structure for discussion. Nothing is written yet.</p>
       <h2 class="t">Contents</h2>
-      <p>Four parts. The first shows the condition settled in. The second weighs staying against leaving. The third is the decision, and the fourth follows it through. Part IV is outlined both ways until the decision is made.</p>
+      <p>Eight parts. The first states the claim: Jews are no longer safe in the UK. The next five make the argument, one part each. Then the other side gets its best shot, and the book ends with the verdict. Each part opens at home, where the argument comes up for real.</p>
       <div class="front">
         <h4 style="margin:0;font-size:20px">Preface: A letter to my children <span class="st">To be written</span></h4>
       </div>
@@ -214,23 +222,29 @@ sup.ref a:hover{text-decoration:underline}
 <script>
 {
 const PARTS=[
- {id:'p1',n:'Part I',name:'Chronic',d:'The condition settled in: not the headline attacks, but the slow daily price.',ch:[
-  ['After the second book','Where book two ended.'],
-  ['The new normal','Security guards, hidden mezuzahs, and the small adjustments that stop feeling strange.'],
-  ['The children','Growing up Jewish in Britain: the girls at school, and a baby son who has never known anything else.']]},
- {id:'p2',n:'Part II',name:'Weighing it up',d:'The honest ledger, with the evidence.',ch:[
-  ['What keeps us here','Family, work, language, home, being British.'],
-  ['What pushes us out','The incidents, the political direction, the silence.'],
-  ['Who else is leaving','British Jews leaving: the numbers and the stories.'],
-  ['Second opinions','Israel, America, Europe and elsewhere: what each offers, and what each costs.']]},
- {id:'p3',n:'Part III',name:'The decision',d:'The most private part of the book.',ch:[
-  ['The conversation','How the family talked it through.'],
-  ['Deciding','']]},
- {id:'p4',n:'Part IV',name:'Either / or',d:'Outlined both ways until the decision is made.',ch:[
-  ['Staying, or leaving','Making a life behind the guards, or packing up a country.'],
-  ['What we kept, what we gave up',''],
-  ['Looking back at Britain',''],
-  ['What Britain lost','The national cost of driving out its Jews.'],
+ {id:'p1',n:'Part I',name:'The claim',d:'Jews are no longer safe in the UK. The conversation at home begins.',ch:[
+  ['No longer safe','The claim stated, and a trip to Israel that plants a seed.']]},
+ {id:'p2',n:'Part II',name:'We used to be safe',d:'Safe enough, at least: safe enough to feel British first.',ch:[
+  ['The Britain I grew up in',''],
+  ['What changed','']]},
+ {id:'p3',n:'Part III',name:'The threat',d:'Who wants to hurt us, and how many incidents there are.',ch:[
+  ['Who wants to hurt us','Islamists, the far left, the far right, and foreign states.'],
+  ['The numbers','']]},
+ {id:'p4',n:'Part IV',name:'The protections have failed',d:'The law, the police and the courts.',ch:[
+  ['The law',''],
+  ['The police',''],
+  ['The courts','']]},
+ {id:'p5',n:'Part V',name:'Politics is failing us',d:'Westminster, and a new sectarian politics.',ch:[
+  ['Westminster',''],
+  ['The new sectarian politics','']]},
+ {id:'p6',n:'Part VI',name:'The public are poisoned',d:'What people have been taught to think about Jews.',ch:[
+  ['Media, culture and campus',''],
+  ['Neighbours, colleagues, friends','And the silence.']]},
+ {id:'p7',n:'Part VII',name:'The case for the defence',d:'The strongest reasons to stay, put fairly.',ch:[
+  ['Reasons to stay','Family, work, home, being British, and who is staying.']]},
+ {id:'p8',n:'Part VIII',name:'The verdict',d:'Live with it, or leave without it.',ch:[
+  ['Live with it','What staying would demand.'],
+  ['Leave without it','Going to Israel, without abandoning Britain.'],
   ['A last letter to my children','']]}
 ];
 let k=0;
