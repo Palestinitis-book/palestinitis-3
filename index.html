@@ -189,7 +189,7 @@ sup.ref a:hover{text-decoration:underline}
       <h2 class="t">Contents</h2>
       <p>Four parts. The first shows the condition settled in. The second weighs staying against leaving. The third is the decision, and the fourth follows it through. Part IV is outlined both ways until the decision is made.</p>
       <div class="front">
-        <h4 style="margin:0;font-size:20px">Preface: A letter to my daughters, again <span class="st">To be written</span></h4>
+        <h4 style="margin:0;font-size:20px">Preface: A letter to my children <span class="st">To be written</span></h4>
       </div>
       <div id="parts"></div>
     </section>
@@ -217,7 +217,7 @@ const PARTS=[
  {id:'p1',n:'Part I',name:'Chronic',d:'The condition settled in: not the headline attacks, but the slow daily price.',ch:[
   ['After the second book','Where book two ended.'],
   ['The new normal','Security guards, hidden mezuzahs, and the small adjustments that stop feeling strange.'],
-  ['The girls','Growing up Jewish in Britain: school, friends, phones.']]},
+  ['The children','Growing up Jewish in Britain: the girls at school, and a baby son who has never known anything else.']]},
  {id:'p2',n:'Part II',name:'Weighing it up',d:'The honest ledger, with the evidence.',ch:[
   ['What keeps us here','Family, work, language, home, being British.'],
   ['What pushes us out','The incidents, the political direction, the silence.'],
@@ -231,7 +231,7 @@ const PARTS=[
   ['What we kept, what we gave up',''],
   ['Looking back at Britain',''],
   ['What Britain lost','The national cost of driving out its Jews.'],
-  ['A last letter to my daughters','']]}
+  ['A last letter to my children','']]}
 ];
 let k=0;
 document.getElementById('parts').innerHTML=PARTS.map(p=>`<div class="part" id="${p.id}"><p class="n">${p.n}</p><h3>${p.name}</h3><p>${p.d}</p>${p.ch.map(c=>{k++;return `<div class="ch"><div class="num">${k}</div><div><h4>${c[0]}</h4>${c[1]?`<p>${c[1]}</p>`:''}</div></div>`}).join('')}</div>`).join('');
