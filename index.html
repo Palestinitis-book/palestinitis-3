@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
+<title>Palestinitis 3</title>
+<meta name="description" content="Palestinitis 3: Live with it or leave without it. A British Jewish family weighs staying or leaving. Work in progress.">
+<meta property="og:title" content="Palestinitis 3">
+<meta property="og:type" content="book">
+<meta property="og:url" content="https://palestinitis-book.github.io/palestinitis-3/">
+<meta property="og:description" content="Live with it or leave without it. Work in progress.">
+<meta name="author" content="Herbert Paganini">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: a serious book in progress, shown to an editor
+   IDEA a book's front matter: title page, contents, a first chapter to read
+   PICTURE the title page itself, large type on a plain field, with the four-part arc drawn as a ruled contents line
+   COLOUR white paper and black ink, one deep red for the parts and marks
+   TYPE Merriweather (his existing face) for reading, Inter for small labels
+   LAYOUT sidebar contents on a laptop; on a phone the contents become a top strip */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--panel:light-dark(#f6f5f3,#1d1d1d);--ink:light-dark(#141414,#efece8);--muted:light-dark(#5f5a56,#a9a39d);--rule:light-dark(#e4e0db,#333);--red:light-dark(#a3121a,#e0565c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.7 Merriweather,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.sans{font-family:Inter,system-ui,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--rule)}
+.brand{font-weight:700;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.theme{font:500 14px Inter,system-ui,sans-serif;background:none;border:1px solid var(--rule);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
+.theme:hover{border-color:var(--ink)}
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;max-width:1180px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:0;align-self:start;padding-block:36px;max-height:100vh;overflow-y:auto}
+nav h2{font:600 13px Inter,system-ui,sans-serif;color:var(--muted);margin:0 0 10px}
+nav ul{list-style:none;margin:0 0 22px;padding:0}
+nav li{margin:2px 0}
+nav a{display:block;text-decoration:none;font:500 15px/1.4 Inter,system-ui,sans-serif;padding:7px 10px;border-radius:6px;color:var(--ink)}
+nav a:hover{background:var(--panel)}
+nav a[aria-current=true]{background:var(--panel);box-shadow:inset 3px 0 0 var(--red);font-weight:600}
+main{padding-block:44px 80px;max-width:720px}
+.view[hidden]{display:none}
+.wip{font:500 14px/1.5 Inter,system-ui,sans-serif;color:var(--muted);border:1px solid var(--rule);border-radius:8px;padding:10px 14px;margin:0 0 36px}
+.wip b{color:var(--ink)}
+h1{font-size:clamp(46px,8vw,84px);line-height:1.02;letter-spacing:-.025em;margin:0 0 18px;font-weight:700}
+.sub{font-size:clamp(19px,2.4vw,23px);line-height:1.5;margin:0 0 10px;font-weight:300}
+.by{font:500 15px Inter,system-ui,sans-serif;color:var(--muted);margin:0 0 40px}
+h2.t{font-size:clamp(30px,4.5vw,40px);line-height:1.1;letter-spacing:-.02em;margin:0 0 18px}
+h3{font-size:22px;line-height:1.3;margin:42px 0 12px;letter-spacing:-.01em}
+p{margin:0 0 18px}
+blockquote{margin:28px 0;padding:4px 0 4px 22px;border-left:3px solid var(--red);font-style:italic}
+.arc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink);margin:8px 0 40px}
+.arc a{text-decoration:none;padding:14px 14px 4px 0;border-right:1px solid var(--rule);margin-right:14px}
+.arc a:last-child{border-right:0;margin-right:0}
+.arc .n{display:block;font:600 13px Inter,system-ui,sans-serif;color:var(--red)}
+.arc .nm{display:block;font-size:19px;font-weight:700;line-height:1.25;margin:4px 0}
+.arc .d{display:block;font:400 14px/1.45 Inter,system-ui,sans-serif;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 0}
+.btn{font:600 15px Inter,system-ui,sans-serif;text-decoration:none;padding:12px 18px;border-radius:8px;border:1px solid var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.part{margin:48px 0 0;padding-top:16px;border-top:2px solid var(--ink)}
+.part .n{font:600 13px Inter,system-ui,sans-serif;color:var(--red);margin:0}
+.part h3{margin:4px 0 6px;font-size:26px}
+.part>p{color:var(--muted);font-size:16px}
+.ch{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.ch .num{font:700 22px Merriweather,serif;color:var(--muted);line-height:1.3}
+.ch h4{margin:0;font-size:20px;line-height:1.35}
+.ch p{margin:6px 0 10px;font-size:16px;line-height:1.6}
+.st{display:inline-block;font:600 12px Inter,system-ui,sans-serif;border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:3px;white-space:nowrap;border:1px solid var(--rule);color:var(--muted)}
+.st.d{border-color:var(--red);color:var(--red)}
+.ch ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.ch li{font:400 13.5px Inter,system-ui,sans-serif;background:var(--panel);border-radius:6px;padding:4px 9px}
+.front{padding:22px 0;border-bottom:1px solid var(--rule)}
+.side{font:400 15px/1.6 Inter,system-ui,sans-serif;background:var(--panel);border-radius:8px;padding:16px 18px;margin:26px 0}
+.side p{margin:0}
+.card{background:var(--panel);border-radius:10px;padding:26px}
+.mail{font:600 18px Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+.kicker{font:600 13px Inter,system-ui,sans-serif;color:var(--red);margin:0 0 6px}
+.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);font:500 15px Inter,system-ui,sans-serif}
+.read{font:600 14px Inter,system-ui,sans-serif;color:var(--red)}
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:26px 0 8px;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.yrs{display:flex;flex-wrap:wrap;gap:6px}
+.yrs button{font:600 14px Inter,system-ui,sans-serif;border:1px solid var(--rule);background:none;color:var(--ink);border-radius:999px;padding:7px 13px;cursor:pointer;min-height:38px}
+.yrs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sel{font:500 14px Inter,system-ui,sans-serif;display:flex;align-items:center;gap:8px}
+.sel select{font:500 15px Inter,system-ui,sans-serif;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:38px}
+.cnt{margin:0;font-size:14px;color:var(--muted)}
+.yh{font-size:26px;margin:34px 0 4px;color:var(--red)}
+.ev{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.ev .dt{font:600 14px/1.5 Inter,system-ui,sans-serif;color:var(--muted);padding-top:2px}
+.ev .tx{margin:0;font-size:16px;line-height:1.55}
+.ev .mt{grid-column:2;font:400 13px/1.5 Inter,system-ui,sans-serif;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px}
+.ev .mt a{color:var(--muted)}
+.tag{border:1px solid var(--rule);border-radius:999px;padding:0 8px}
+.tag.u{border-color:var(--red);color:var(--red)}
+@media(max-width:600px){.ev{grid-template-columns:minmax(0,1fr)}.ev .mt{grid-column:1}}
+.next{margin-top:48px;padding-top:20px;border-top:1px solid var(--rule);font:500 15px Inter,system-ui,sans-serif}
+footer{grid-column:1/-1;border-top:1px solid var(--rule);padding-block:22px 34px;font:400 14px Inter,system-ui,sans-serif;color:var(--muted)}
+@media(max-width:880px){
+.wrap{grid-template-columns:minmax(0,1fr);gap:0}
+nav{position:static;max-height:none;padding-block:14px 0;border-bottom:1px solid var(--rule)}
+nav h2{display:none}
+nav ul{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;padding-bottom:4px}
+nav li{flex:0 0 auto}
+nav a{white-space:nowrap;border:1px solid var(--rule)}
+
+main{padding-block:30px 60px}
+}
+@media(max-width:600px){
+body{font-size:16.5px}
+.arc{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:8px}
+.arc a:nth-child(2n){border-right:0;margin-right:0}
+.ch{grid-template-columns:32px minmax(0,1fr)}
+.ch .num{font-size:18px}
+}
+
+/* References: built at runtime from #refs-data, so they survive a restyle */
+sup.ref{font:600 .68em Inter,system-ui,sans-serif;line-height:0;margin-left:1px}
+sup.ref a{text-decoration:none;color:var(--red);padding:0 1px}
+sup.ref a:hover{text-decoration:underline}
+.refs{margin-top:48px;padding-top:8px;border-top:1px solid var(--rule)}
+.refs h3{margin-top:16px}
+.refs ol{padding-left:1.6em;font-size:.86em;line-height:1.6}
+.refs li{margin:0 0 12px;overflow-wrap:anywhere}
+.refs li::marker{font-family:Inter,system-ui,sans-serif;color:var(--muted)}
+.refs .rl{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px;font:500 13px Inter,system-ui,sans-serif}
+.refs .rl a,.ev .cit a{color:var(--muted)}
+.refs .up{text-decoration:none;margin-right:6px;font-family:Inter,system-ui,sans-serif}
+.ev .cit{grid-column:2;margin-top:2px;font:500 13px Inter,system-ui,sans-serif;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
+@keyframes hl{from{background:color-mix(in srgb,var(--red) 22%,transparent)}to{background:transparent}}
+.hl{animation:hl 2.4s ease-out}
+.dl{padding-left:1.2em}
+.dl li{margin:0 0 8px}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">Palestinitis 3</a>
+  <button class="theme" id="theme" type="button">Dark mode</button>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Book">
+    <h2>Book three</h2>
+    <ul>
+      <li><a href="#home">About the book</a></li>
+      <li><a href="#contents">Contents</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <h2>The earlier books</h2>
+    <ul>
+      <li><a href="https://palestinitis-book.github.io/palestinitis/">Book one: Palestinitis</a></li>
+      <li><a href="https://palestinitis-book.github.io/palestinitis-2/">Book two: Palestinitis 2</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="view" id="v-home">
+      <p class="wip"><b>Early draft.</b> The third book has only just begun. Nothing is written yet, and the structure below is a first proposal that will change. Please don't quote without asking.</p>
+      <h1>Palestinitis 3</h1>
+      <p class="sub">Live with it or leave without it.</p>
+      <p class="by">Herbert Paganini</p>
+
+      <div class="arc" aria-label="The four parts">
+        <a href="#contents" data-part="p1"><span class="n">Part I</span><span class="nm">Chronic</span><span class="d">The new normal</span></a>
+        <a href="#contents" data-part="p2"><span class="n">Part II</span><span class="nm">Weighing it up</span><span class="d">Reasons to stay, reasons to go</span></a>
+        <a href="#contents" data-part="p3"><span class="n">Part III</span><span class="nm">The decision</span><span class="d">The family decides</span></a>
+        <a href="#contents" data-part="p4"><span class="n">Part IV</span><span class="nm">Either / or</span><span class="d">Living with it, or leaving</span></a>
+      </div>
+
+      <h3>What this book is</h3>
+      <p>The first book, <a href="https://palestinitis-book.github.io/palestinitis/"><i>Palestinitis</i></a>, asked what happened. The second asked why it hasn't stopped. This one asks what now, for us.</p>
+      <p>Once hatred of Jews is a permanent feature of British life, a Jewish family has two choices. It can learn to live with it, the way you learn to live with a chronic illness. Or it can leave, and give up a country it loves. This book is about that decision.</p>
+      <h3>Why the title</h3>
+      <p>&ldquo;Live with it&rdquo; is what doctors say about a condition that won't go away, and what Jews in Britain keep being told. In &ldquo;leave without it&rdquo;, the &ldquo;it&rdquo; could be the disease, which you'd only escape by going, or Britain itself, the home you would lose. That double meaning is the book.</p>
+
+      <div class="cta">
+        <a class="btn primary" href="#contents">See the contents</a>
+      </div>
+      <p class="sans" style="font-size:15px;color:var(--muted)">If the books are useful to you and you would like to support the writing, you can <a href="https://buymeacoffee.com/palestinitis" target="_blank" rel="noopener">buy me a coffee</a>. Thank you.</p>
+    </section>
+
+    <section class="view" id="v-contents" hidden>
+      <p class="wip"><b>Proposed outline.</b> A first structure for discussion. Nothing is written yet.</p>
+      <h2 class="t">Contents</h2>
+      <p>Four parts. The first shows the condition settled in. The second weighs staying against leaving. The third is the decision, and the fourth follows it through. Part IV is outlined both ways until the decision is made.</p>
+      <div class="front">
+        <h4 style="margin:0;font-size:20px">Preface: A letter to my daughters, again <span class="st">To be written</span></h4>
+      </div>
+      <div id="parts"></div>
+    </section>
+
+    <section class="view" id="v-contact" hidden>
+      <h2 class="t">Contact</h2>
+      <div class="card">
+        <p>To get in touch about the book, write to:</p>
+        <p class="mail" style="margin:0"><a href="mailto:palestinitisbook@gmail.com">palestinitisbook@gmail.com</a></p>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <p style="margin:0">If the book has been useful to you and you would like to support the writing, you can <a href="https://buymeacoffee.com/palestinitis" target="_blank" rel="noopener">buy me a coffee</a>. Thank you.</p>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <p style="margin:0"><b>About the name.</b> The pen name is a homage to Herbert Pagani (1944–1988), the Jewish singer, poet and artist born in Libya, whose <i>Plaidoyer pour ma terre</i> (“Plea for my land”) is one of the most moving defences of Israel ever written. <a href="https://www.youtube.com/watch?v=JQoO2ATpoQo" target="_blank" rel="noopener">Watch him perform it on YouTube</a> (with an English translation).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© Herbert Paganini. Palestinitis 3 is an early work in progress. <a href="https://buymeacoffee.com/palestinitis" target="_blank" rel="noopener">Buy me a coffee</a></footer>
+</div>
+<script>
+{
+const PARTS=[
+ {id:'p1',n:'Part I',name:'Chronic',d:'The condition settled in: not the headline attacks, but the slow daily price.',ch:[
+  ['After the second book','Where book two ended.'],
+  ['The new normal','Security guards, hidden mezuzahs, and the small adjustments that stop feeling strange.'],
+  ['The girls','Growing up Jewish in Britain: school, friends, phones.']]},
+ {id:'p2',n:'Part II',name:'Weighing it up',d:'The honest ledger, with the evidence.',ch:[
+  ['What keeps us here','Family, work, language, home, being British.'],
+  ['What pushes us out','The incidents, the political direction, the silence.'],
+  ['Who else is leaving','British Jews leaving: the numbers and the stories.'],
+  ['Second opinions','Israel, America, Europe and elsewhere: what each offers, and what each costs.']]},
+ {id:'p3',n:'Part III',name:'The decision',d:'The most private part of the book.',ch:[
+  ['The conversation','How the family talked it through.'],
+  ['Deciding','']]},
+ {id:'p4',n:'Part IV',name:'Either / or',d:'Outlined both ways until the decision is made.',ch:[
+  ['Staying, or leaving','Making a life behind the guards, or packing up a country.'],
+  ['What we kept, what we gave up',''],
+  ['Looking back at Britain',''],
+  ['What Britain lost','The national cost of driving out its Jews.'],
+  ['A last letter to my daughters','']]}
+];
+let k=0;
+document.getElementById('parts').innerHTML=PARTS.map(p=>`<div class="part" id="${p.id}"><p class="n">${p.n}</p><h3>${p.name}</h3><p>${p.d}</p>${p.ch.map(c=>{k++;return `<div class="ch"><div class="num">${k}</div><div><h4>${c[0]}</h4>${c[1]?`<p>${c[1]}</p>`:''}</div></div>`}).join('')}</div>`).join('');
+const views=[...document.querySelectorAll('section.view')].map(s=>s.id.slice(2));
+const navLinks=[...document.querySelectorAll('nav a')];
+function show(name,part){
+  if(!views.includes(name))name='home';
+  views.forEach(v=>document.getElementById('v-'+v).hidden=v!==name);
+  navLinks.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+name?'true':'false'));
+  if(part){const el=document.getElementById(part);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});return}}
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-part]');if(!a)return;e.preventDefault();if(location.hash!=='#contents')history.pushState(null,'','#contents');show('contents',a.dataset.part)});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-chron]');if(!a)return;e.preventDefault();history.pushState(null,'','#chronicle');show('chronicle');const el=document.getElementById(a.getAttribute('href').slice(1));if(el)el.scrollIntoView({block:'center'})});
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+
+const root=document.documentElement,btn=document.getElementById('theme');
+function isDark(){const t=root.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function label(){btn.textContent=isDark()?'Light mode':'Dark mode'}
+try{const s=localStorage.getItem('pal-theme');if(s)root.dataset.theme=s}catch(e){}
+label();
+btn.addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('pal-theme',root.dataset.theme)}catch(e){}label()});
+}
+
+</script>
+</body>
+</html>
