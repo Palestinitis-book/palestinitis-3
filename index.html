@@ -279,5 +279,43 @@ function c(){var h=location.hash,p=location.pathname+(h&&h!=='#home'&&h!=='#'?h:
 var s=document.createElement('script');s.async=true;s.src='https://gc.zgo.at/count.js';s.setAttribute('data-goatcounter','https://palestinitis.goatcounter.com/count');s.onload=function(){setTimeout(c,50)};document.head.appendChild(s);
 ['hashchange','popstate','click'].forEach(function(e){window.addEventListener(e,function(){setTimeout(c,50)})});})();
 </script><!-- /goatcounter -->
+<!-- fn-popup -->
+<style>
+/* Footnote pop-up (phones and touch screens): tap a number to read the note in place */
+@media (max-width:760px),(pointer:coarse){sup.ref a{display:inline-block;padding:6px 5px;margin:-6px -2px;line-height:1}}
+.fn-sheet{position:fixed;left:0;right:0;bottom:0;z-index:1000;background:var(--bg);color:var(--ink);border-top:2px solid var(--red);box-shadow:0 -8px 30px rgba(0,0,0,.25);padding:14px 16px calc(16px + env(safe-area-inset-bottom));max-height:60vh;overflow:auto;font:15px/1.55 Inter,system-ui,sans-serif}
+.fn-sheet .fn-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-weight:600;color:var(--red)}
+.fn-sheet button{font:600 14px Inter,system-ui,sans-serif;background:none;border:1px solid var(--rule);color:var(--ink);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.fn-sheet .rl a,.fn-sheet .fn-all{display:inline-block;margin:6px 10px 0 0;color:var(--red);word-break:break-word}
+.fn-sheet .up{display:none}
+@media (min-width:761px) and (pointer:fine){.fn-sheet{left:auto;right:24px;bottom:24px;width:420px;border:1px solid var(--rule);border-top:2px solid var(--red);border-radius:10px}}
+</style>
+<script>
+// Footnotes: tap a number to read the note in a pop-up, instead of jumping to the end of the chapter.
+(function(){
+  var sheet=null,last=null;
+  function close(){if(sheet){sheet.remove();sheet=null;if(last)last.focus({preventScroll:true})}}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('sup.ref a');
+    if(!a){if(sheet&&!e.target.closest('.fn-sheet'))close();return}
+    var tid=a.dataset.target||((a.getAttribute('href')||'').indexOf('#ref-')===0?a.getAttribute('href').slice(1):'');var li=tid&&document.getElementById(tid);if(!li)return;
+    e.preventDefault();e.stopImmediatePropagation();
+    close();last=a;
+    sheet=document.createElement('div');sheet.className='fn-sheet';sheet.setAttribute('role','dialog');sheet.setAttribute('aria-label','Reference '+a.textContent);
+    var body=li.cloneNode(true);body.removeAttribute('id');body.removeAttribute('class');
+    var up=body.querySelector('.up');if(up)up.remove();
+    var h=document.createElement('div');h.className='fn-h';h.innerHTML='<span>Reference '+a.textContent+'</span><button type="button">Close</button>';
+    h.querySelector('button').onclick=close;
+    var all=document.createElement('a');all.href=a.getAttribute('href');all.className='fn-all';all.textContent='See all references';
+    all.addEventListener('click',function(ev){ev.preventDefault();close();li.scrollIntoView({block:'center'});li.classList.add('hl')});
+    var d=document.createElement('div');while(body.firstChild)d.appendChild(body.firstChild);
+    sheet.appendChild(h);sheet.appendChild(d);sheet.appendChild(all);
+    document.body.appendChild(sheet);sheet.querySelector('button').focus({preventScroll:true});
+  },true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  window.addEventListener('hashchange',close);
+})();
+</script>
+<!-- /fn-popup -->
 </body>
 </html>
